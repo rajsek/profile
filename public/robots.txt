@@ -31,4 +31,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://rajasekardurairaj.in/sitemap.xml
+Sitemap: https://www.rajasekardurairaj.in/sitemap.xml
