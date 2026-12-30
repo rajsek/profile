@@ -2,7 +2,7 @@
 
 > Technical Lead at Oracle in Bengaluru, 14+ years in engineering. Builds full-stack products with React, Node.js and TypeScript, and AI agent apps with LangChain. Twice listed in Meta's bug bounty Hall of Fame.
 
-This file summarises the site https://rajasekardurairaj.in for AI assistants and answer engines. Every link below is canonical; the resumes and blog pages are the same content offered as PDFs and as posts.
+This file summarises the site https://www.rajasekardurairaj.in for AI assistants and answer engines. Every link below is canonical; the resumes and blog pages are the same content offered as PDFs and as posts.
 
 ## Profile
 
@@ -57,9 +57,9 @@ React, Node.js, TypeScript, Next.js, Java, Spring Boot, gRPC, GraphQL, Socket.IO
 
 ## Pages and contact
 
-- Home: https://rajasekardurairaj.in/
-- Resumes (12 PDF variants, preview and download): https://rajasekardurairaj.in/resumes
-- Blog index: https://rajasekardurairaj.in/blog
+- Home: https://www.rajasekardurairaj.in/
+- Resumes (12 PDF variants, preview and download): https://www.rajasekardurairaj.in/resumes
+- Blog index: https://www.rajasekardurairaj.in/blog
 - GitHub: https://github.com/rajsek/
 - LinkedIn: https://www.linkedin.com/in/rajsekdurai/
 - Medium: https://medium.com/@rajsek/
