@@ -1,0 +1,66 @@
+# Raja Sekar D
+
+> Technical Lead at Oracle in Bengaluru, 14+ years in engineering. Builds full-stack products with React, Node.js and TypeScript, and AI agent apps with LangChain. Twice listed in Meta's bug bounty Hall of Fame.
+
+This file summarises the site https://rajasekardurairaj.in for AI assistants and answer engines. Every link below is canonical; the resumes and blog pages are the same content offered as PDFs and as posts.
+
+## Profile
+
+- Name: Raja Sekar D (goes by Raja Sekar)
+- Role: Technical Lead at Oracle India, Bengaluru, India
+- Experience: 14+ years, starting September 2012 at TCS
+- Focus: full-stack product engineering (React, Node.js, TypeScript, Next.js), micro-frontends, developer tooling, and AI agent apps with LangChain
+- Also: security research, with responsibly disclosed findings at Meta, Samsung, Zerodha and BNY Mellon
+
+## Core stack
+
+React, Node.js, TypeScript, Next.js, Java, Spring Boot, gRPC, GraphQL, Socket.IO, Redux, Tailwind CSS, Angular, Web Components, micro-frontends, ag-Grid, Docker, Kubernetes, Jenkins, PostgreSQL, Vercel, LangChain. Currently learning LangGraph, RAG and LLM evaluation.
+
+## Experience
+
+- Oracle India, Technical Lead (Jul 2021 - present): reusable React components adopted across CX teams, React inside Oracle JET through Preact-Compat, micro-frontend work spanning OJET and React, migration of apps from VMs to Kubernetes, and a LangChain agent app that triages bug reports for the Anthropic Glass project by checking each reported issue against the code across connected repositories. Also drove AI adoption in the team (Jira stories to Figma designs to VBCS apps) and built a Codex skill shared across the team.
+- BNY Mellon Technology, Tech Lead (Oct 2017 - Jul 2021): orchestration portal handling 100k+ records, 50% faster app through code, caching and infrastructure work, containerised architecture with CI/CD (30% faster deployments, 25% shorter release cycles), and a React + Tailwind UI for CLI deployments.
+- KRDS, Senior Software Developer (Aug 2016 - Oct 2017): web apps and chatbots for brands such as AXA and Thomas Cook, including a Facebook Business Manager tool managing 1000+ employee accounts.
+- TCS, Software Engineer (Sep 2012 - Aug 2016): Strategic Lead Management and E-Statement applications, plus an internal WebRTC video-banking proof of concept.
+
+## Education
+
+- Sri Sairam Engineering College, B.Tech in Information Technology (2008 - 2012), https://sairam.edu.in
+
+## Recognition
+
+- Meta bug bounty Hall of Fame, 2015 and 2022 ($25K in rewards across disclosed reports)
+- BountyCon 2022 CTF, top 10
+- BNY Mellon Cyber Steward, Jun 2021
+- Samsung security acknowledgment, Jul 2017
+- Zerodha security acknowledgment, Feb 2016
+
+## Projects
+
+- [PokerPeeker](https://github.com/rajsek/PokerPeeker-Internal-Vote-Audit): Chrome extension that audits PlanITPoker votes in a side panel, flags conflicts, and exports room audit data as JSON.
+- [VBCS Variable Inspector](https://github.com/rajsek/VBCS-Variable-Inspector-): Chrome dev tool for debugging Oracle VBCS/OJET apps, with runtime binding inspection, state manager, query and export/import.
+- [WebSocket Debugger + Security Workbench](https://github.com/rajsek/WebSocket-Debugger-Security-Workbench): TypeScript MV3 Chrome extension with a React WebSocket debugger and an authorized, host-bound security lab that exports redacted evidence.
+- [Marathon photo platform data leak](https://medium.com/codetodeploy/i-found-a-data-leak-while-buying-my-marathon-photos-0829124ac386): IDOR found while buying race photos, reported and fixed.
+
+## Writing (Medium)
+
+- [How to Remove Android Adware and Bloatware Without Root (ADB + Codex)](https://medium.com/codetodeploy/cleaning-up-four-family-phones-with-codex-15ef5e7244ed)
+- [AWS CLI S3 Sync in Jenkins: Working Around MIME Permission Errors](https://medium.com/@rajsek/aws-cli-s3-sync-in-jenkins-working-around-mime-permission-errors-c1cf30945406)
+- [Jenkins Passed. My Bucket Was Missing Files.](https://medium.com/codetodeploy/jenkins-passed-my-bucket-was-missing-files-fe0954b1341d)
+- [I Found a Data Leak While Buying My Marathon Photos](https://medium.com/codetodeploy/i-found-a-data-leak-while-buying-my-marathon-photos-0829124ac386)
+- [When Trusted Types Blocked My WebSocket Debugger](https://blog.devops.dev/when-trusted-types-blocked-my-websocket-debugger-7daab465f68e)
+- [How to Test Authenticated WebSockets in the Browser: A Floating Console Script](https://medium.com/codetodeploy/testing-websockets-is-hard-so-i-built-a-floating-console-c0d3102e4795)
+- [OJET/VBCS Variable Inspector Part 2: From Scriptlet to Chrome Extension](https://medium.com/@rajsek/ojet-vbcs-variable-inspector-part-2-from-scriptlet-to-chrome-extension-2a0582e2e7df)
+- [OJET/VBCS Variable Inspector (V1) Scriptlet](https://medium.com/@rajsek/ojet-vbcs-variable-inspector-v1-scriptlet-9acc27e4de80)
+- [ReDoS in Node.js: How One Regex Can Freeze Your Entire Server](https://blog.devops.dev/redos-in-node-js-how-one-regex-can-freeze-your-entire-server-dccd1eb02ee3)
+- [Redis Cluster: PING Returns PONG but Reads and Writes Fail](https://blog.devops.dev/ping-was-green-redis-was-still-broken-d618b26649f5)
+
+## Pages and contact
+
+- Home: https://rajasekardurairaj.in/
+- Resumes (12 PDF variants, preview and download): https://rajasekardurairaj.in/resumes
+- Blog index: https://rajasekardurairaj.in/blog
+- GitHub: https://github.com/rajsek/
+- LinkedIn: https://www.linkedin.com/in/rajsekdurai/
+- Medium: https://medium.com/@rajsek/
+- Email: rajisekar.d@gmail.com
