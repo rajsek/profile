@@ -9,6 +9,7 @@ import { DATA } from "@/data/resume";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import { Inter as FontSans } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 
 const fontSans = FontSans({
@@ -48,8 +49,14 @@ const personJsonLd = {
   award: DATA.awards.map((award) => `${award.title} (${award.dates})`),
 };
 
+// GA4 property for this site. The Google Ads conversion tag below is separate
+// and unchanged. This slot is empty until a GA4 property exists, so no broken
+// tag ships in the meantime: set NEXT_PUBLIC_GA_MEASUREMENT_ID (G-XXXXXXXXXX)
+// in Vercel and both tags fire.
+const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+
 export const metadata: Metadata = {
-  metadataBase: new URL(DATA.url),
+  metadataBase: new URL("https://www.rajasekardurairaj.in"),
   title: {
     default: DATA.name,
     template: `%s | ${DATA.name}`,
@@ -113,6 +120,11 @@ export default function RootLayout({
         <Analytics />
       </body>
       <GoogleAnalytics gaId="AW-1016144362" />
+      {GA_MEASUREMENT_ID ? (
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}');`}
+        </Script>
+      ) : null}
     </html>
   );
 }
