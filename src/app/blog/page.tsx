@@ -11,11 +11,11 @@ const DESC =
 export const metadata: Metadata = {
   title: "Blog",
   description: DESC,
-  alternates: { canonical: "https://rajasekardurairaj.in/blog" },
+  alternates: { canonical: "https://www.rajasekardurairaj.in/blog" },
   openGraph: {
     title: "Raja Sekar D - Blog",
     description: DESC,
-    url: "https://rajasekardurairaj.in/blog",
+    url: "https://www.rajasekardurairaj.in/blog",
     type: "website",
   },
 };
