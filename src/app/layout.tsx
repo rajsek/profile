@@ -19,7 +19,7 @@ const fontSans = FontSans({
 
 // Structured data for search engines and AI assistants: one Person record built
 // from the same DATA the page renders, so it cannot drift from the site.
-const siteUrl = "https://rajasekardurairaj.in";
+const siteUrl = "https://www.rajasekardurairaj.in";
 const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${DATA.name}`,
     description: DATA.description,
-    url: DATA.url,
+    url: "https://www.rajasekardurairaj.in",
     siteName: `${DATA.name}`,
     locale: "en_US",
     type: "website",
