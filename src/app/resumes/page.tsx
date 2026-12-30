@@ -8,7 +8,7 @@ import {
 
 export const dynamic = "force-dynamic";
 
-const PAGE_URL = "https://rajasekardurairaj.in/resumes";
+const PAGE_URL = "https://www.rajasekardurairaj.in/resumes";
 const PAGE_TITLE = "Resumes";
 const PAGE_DESC =
   "Resumes of Raja Sekar D, Technical Lead in Bengaluru: full-stack, UI, AI and security variants, 1-page and 2-page. Preview and download as PDF.";
