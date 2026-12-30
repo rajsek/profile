@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const SITE = "https://rajasekardurairaj.in";
+const SITE = "https://www.rajasekardurairaj.in";
 
 // Individual posts live on Medium, so only the site's own pages are listed.
 export default function sitemap(): MetadataRoute.Sitemap {
