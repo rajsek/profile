@@ -16,6 +16,38 @@ const fontSans = FontSans({
   variable: "--font-sans",
 });
 
+// Structured data for search engines and AI assistants: one Person record built
+// from the same DATA the page renders, so it cannot drift from the site.
+const siteUrl = "https://rajasekardurairaj.in";
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Raja Sekar D",
+  alternateName: DATA.name,
+  url: siteUrl,
+  image: `${siteUrl}${DATA.avatarUrl}`,
+  jobTitle: DATA.work[0].title,
+  worksFor: { "@type": "Organization", name: DATA.work[0].company },
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Bengaluru",
+    addressCountry: "IN",
+  },
+  email: `mailto:${DATA.contact.email}`,
+  sameAs: [
+    DATA.contact.social.GitHub.url,
+    DATA.contact.social.LinkedIn.url,
+    DATA.contact.social.Medium.url,
+  ],
+  knowsAbout: DATA.skills.filter((skill) => !skill.includes("(learning)")),
+  alumniOf: {
+    "@type": "CollegeOrUniversity",
+    name: DATA.education[0].school,
+    url: DATA.education[0].href,
+  },
+  award: DATA.awards.map((award) => `${award.title} (${award.dates})`),
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(DATA.url),
   title: {
@@ -68,6 +100,10 @@ export default function RootLayout({
           fontSans.variable
         )}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <ThemeProvider attribute="class" defaultTheme="light">
           <TooltipProvider delayDuration={0}>
             {children}
